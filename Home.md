@@ -1,1 +1,13 @@
 Welcome to (unofficial) Grasscutter wiki. But it gets updated whenever I learn new things.
+
+# Running
+Tutorial for running your own server (locally) can be found <a href="https://github.com/aemirooo/grasscutter-wiki/wiki/1.-Running">here</a>.
+
+# Join Method
+Guide for joining a server (locally or publicly hosted) can be found <a href="https://github.com/aemirooo/grasscutter-wiki/wiki/2.-Join-Method">here</a>.
+
+# Errors
+Guide for every existing errors that can get by many users, a fix for some of them can be found <a href="https://github.com/aemirooo/grasscutter-wiki/wiki/3.-Errors">here</a>.
+
+# Hosting
+Tutorial for hosting your own server (locally or publicly hosted) can be found here. (missing link...)
