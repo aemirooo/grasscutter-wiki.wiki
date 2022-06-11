@@ -1,0 +1,1 @@
+Welcome to (unofficial) Grasscutter wiki. But it gets updated whenever I learn new things.
